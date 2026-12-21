@@ -8,6 +8,7 @@ Plateforme visée : iOS (pour l'instant).
 
 ## Contenu
 
+- `unity/` : le vrai jeu, projet Unity 6. Voir [unity/README.md](unity/README.md) pour l'ouvrir.
 - `prototype/` : prototype jouable dans le navigateur (Three.js).
   - `index.html` : la page du jeu (lancer, vent, caméra, interface).
   - `fold.js` : le pliage de l'avion.
